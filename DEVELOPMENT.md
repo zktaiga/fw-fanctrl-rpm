@@ -208,8 +208,8 @@ framework_tool --version
 The target uses an isolated, git-ignored `.build/framework-tool` RPM tree. Set
 `RPM_TOPDIR` to an absolute path to override it. Install `make`, `rpm-build`,
 `rpmdevtools`, and the spec's build dependencies first. CI runs `make check`,
-builds both the RPM and SRPM, and installs/smoke-tests the binary on Fedora 43
-and 44, matching the COPR chroots. Keep the CI matrix aligned with COPR.
+builds both the RPM and SRPM, and installs/smoke-tests the binary on Fedora 43,
+44, and 45. Keep the CI matrix aligned with the COPR chroots.
 
 ## Publishing to COPR
 
